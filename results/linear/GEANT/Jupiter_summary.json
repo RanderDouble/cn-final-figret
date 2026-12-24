@@ -1,0 +1,13 @@
+{
+  "topo": "GEANT",
+  "algo": "Jupiter",
+  "solver_backend": "highs",
+  "num_steps": 2681,
+  "mean_norm_mlu": 1.1486942489664491,
+  "p50_norm_mlu": 1.1030785813834711,
+  "p95_norm_mlu": 1.425641480412609,
+  "p99_norm_mlu": 1.5939990709459433,
+  "max_norm_mlu": 2.013351570832781,
+  "avg_decision_time_ms": 15.12697330494492,
+  "total_solve_time_s": 40.55541543055733
+}

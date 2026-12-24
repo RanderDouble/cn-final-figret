@@ -1,0 +1,13 @@
+{
+  "topo": "Facebook_pod_a",
+  "algo": "predict",
+  "solver_backend": "highs",
+  "num_steps": 2488,
+  "mean_norm_mlu": 1.296724331258753,
+  "p50_norm_mlu": 1.246179787417093,
+  "p95_norm_mlu": 1.7200802934220576,
+  "p99_norm_mlu": 2.0237233828792585,
+  "max_norm_mlu": 2.8085901232947177,
+  "avg_decision_time_ms": 1.7666080637009671,
+  "total_solve_time_s": 4.395320862488006
+}

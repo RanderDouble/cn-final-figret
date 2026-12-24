@@ -1,0 +1,22 @@
+# Local virtual environments
+.venv*
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime caches & Slurm logs
+figret/benchmarks/linear/predict_cache/
+*.out
+*.err
+*.log
+
+# Gurobi licenses & credentials (never commit)
+*.lic
+.env
+
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/

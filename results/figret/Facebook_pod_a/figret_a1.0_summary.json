@@ -1,0 +1,17 @@
+{
+  "topo": "Facebook_pod_a",
+  "algo": "figret_a1.0",
+  "solver_backend": "torch",
+  "num_steps": 2488,
+  "mean_norm_mlu": 1.3109537718123596,
+  "p50_norm_mlu": 1.3021395617101397,
+  "p95_norm_mlu": 1.4542450551050738,
+  "p99_norm_mlu": 1.5660922781775402,
+  "max_norm_mlu": 1.7178282850139217,
+  "avg_decision_time_ms": 0.297870411167163,
+  "total_solve_time_s": 0.7411015829839016,
+  "total_train_time_s": 56.785306667999976,
+  "epochs": 3,
+  "batch_size": 32,
+  "alpha": 1.0
+}

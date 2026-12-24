@@ -1,0 +1,59 @@
+{
+  "topo": "GEANT",
+  "num_sd_pairs": 462,
+  "num_paths": 1386,
+  "algorithms": {
+    "figret": {
+      "spearman_var_vs_max_ratio": -0.27188432131672247,
+      "spearman_var_vs_max_sensitivity": -0.4658354300132198,
+      "p_value_ratio": 2.843863902092419e-09,
+      "p_value_sensitivity": 2.9082499244954226e-26,
+      "mean_max_ratio_all": 0.4610616982274234,
+      "mean_max_ratio_stable_bottom50": 0.48330211303841036,
+      "mean_max_ratio_bursty_top25": 0.42084758774262554,
+      "mean_max_sens_all": 0.11847465016244464,
+      "mean_max_sens_stable_bottom50": 0.18751891399477555,
+      "mean_max_sens_bursty_top25": 0.03437887383144818,
+      "global_max_path_sensitivity": 0.9918968199345032
+    },
+    "dote": {
+      "spearman_var_vs_max_ratio": -0.03229628324384301,
+      "spearman_var_vs_max_sensitivity": -0.43573937529232387,
+      "p_value_ratio": 0.48863442560512693,
+      "p_value_sensitivity": 7.850685783821343e-23,
+      "mean_max_ratio_all": 0.5832655074803904,
+      "mean_max_ratio_stable_bottom50": 0.5841160222682481,
+      "mean_max_ratio_bursty_top25": 0.5829401386095507,
+      "mean_max_sens_all": 0.1252905613152767,
+      "mean_max_sens_stable_bottom50": 0.1953507022430054,
+      "mean_max_sens_bursty_top25": 0.041626411682761016,
+      "global_max_path_sensitivity": 0.9939444396001634
+    },
+    "Jupiter": {
+      "spearman_var_vs_max_ratio": 0.04043690348497973,
+      "spearman_var_vs_max_sensitivity": -0.43269956624045114,
+      "p_value_ratio": 0.3858551940367636,
+      "p_value_sensitivity": 1.6704963750812454e-22,
+      "mean_max_ratio_all": 0.4733723018855097,
+      "mean_max_ratio_stable_bottom50": 0.4579284811278453,
+      "mean_max_ratio_bursty_top25": 0.48048419433748735,
+      "mean_max_sens_all": 0.0979070884970817,
+      "mean_max_sens_stable_bottom50": 0.15415395088735886,
+      "mean_max_sens_bursty_top25": 0.03030671951988728,
+      "global_max_path_sensitivity": 0.666666666666668
+    },
+    "oblivious": {
+      "spearman_var_vs_max_ratio": -0.0883261194985447,
+      "spearman_var_vs_max_sensitivity": -0.4381660385438868,
+      "p_value_ratio": 0.05781948461963996,
+      "p_value_sensitivity": 4.272970233388722e-23,
+      "mean_max_ratio_all": 0.8335226022035274,
+      "mean_max_ratio_stable_bottom50": 0.8385184255248658,
+      "mean_max_ratio_bursty_top25": 0.8260631878443268,
+      "mean_max_sens_all": 0.1859674612477868,
+      "mean_max_sens_stable_bottom50": 0.2914059635867357,
+      "mean_max_sens_bursty_top25": 0.06059978937867125,
+      "global_max_path_sensitivity": 1.0
+    }
+  }
+}

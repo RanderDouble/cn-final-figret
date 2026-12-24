@@ -1,0 +1,17 @@
+{
+  "topo": "GEANT",
+  "algo": "dote",
+  "solver_backend": "torch",
+  "num_steps": 2681,
+  "mean_norm_mlu": 1.0053573045221154,
+  "p50_norm_mlu": 1.0003320347491833,
+  "p95_norm_mlu": 1.0130960918438785,
+  "p99_norm_mlu": 1.1055541537736215,
+  "max_norm_mlu": 1.3759266279885418,
+  "avg_decision_time_ms": 0.198963560994894,
+  "total_solve_time_s": 0.5334213070273108,
+  "total_train_time_s": 50.27801738800008,
+  "epochs": 3,
+  "batch_size": 32,
+  "alpha": 0.0
+}

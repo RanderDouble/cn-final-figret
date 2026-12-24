@@ -1,0 +1,17 @@
+{
+  "topo": "GEANT",
+  "algo": "figret",
+  "solver_backend": "torch",
+  "num_steps": 2681,
+  "mean_norm_mlu": 1.0041746792890027,
+  "p50_norm_mlu": 1.000295124928075,
+  "p95_norm_mlu": 1.0114981731444994,
+  "p99_norm_mlu": 1.0897652741591433,
+  "max_norm_mlu": 1.1632137839009458,
+  "avg_decision_time_ms": 0.16718933106330944,
+  "total_solve_time_s": 0.4482345965807326,
+  "total_train_time_s": 101.80801040865481,
+  "epochs": 3,
+  "batch_size": 32,
+  "alpha": 0.03
+}
